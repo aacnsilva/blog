@@ -179,7 +179,7 @@ fn assert_home_landing(home: &str) {
         .find("<ul class=\"latest-posts\">")
         .expect("home lists the latest posts");
     assert!(latest > last_position, "writing comes after the projects");
-    assert!(home.contains("<a href=\"/blog/\">All 13 posts →</a>"));
+    assert!(home.contains("<a href=\"/blog/\">All 14 posts →</a>"));
     // Only the six newest posts; the archive has the rest.
     let list = &home[latest..];
     let list = &list[..list.find("</ul>").expect("latest posts list closes")];
@@ -268,9 +268,18 @@ fn assert_post_pages(root: &Path) {
         "why-just-add-rag-still-gets-the-exam-wrong/index.html",
     );
     assert!(rag_exam.contains("Previous Post"));
-    assert!(rag_exam.contains("<span class=\"post-nav__disabled\">Next Post"));
+    assert!(rag_exam.contains("href=\"/an-ai-finance-assistant-without-a-server-database/\""));
     assert!(rag_exam.contains("href=\"/your-coding-agent-takes-shortcuts-because-you-let-it/\""));
     assert!(rag_exam.contains("<table>"));
+
+    let justina = read(
+        root,
+        "an-ai-finance-assistant-without-a-server-database/index.html",
+    );
+    assert!(justina.contains("Previous Post"));
+    assert!(justina.contains("<span class=\"post-nav__disabled\">Next Post"));
+    assert!(justina.contains("href=\"/why-just-add-rag-still-gets-the-exam-wrong/\""));
+    assert!(justina.contains("<table>"));
 
     let newest = read(
         root,
