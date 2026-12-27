@@ -383,7 +383,10 @@ fn assert_unlisted_privacy_page(root: &Path) {
     assert!(privacy.contains("Privacy Policy — Justa"));
     assert!(privacy.contains("Política de privacidade — Justa"));
     assert!(privacy.contains("A Justa"));
-    assert!(privacy.contains("does not run a server"));
+    assert!(!privacy.contains("does not run a server"));
+    assert!(privacy.contains("id=\"en-justina\""));
+    assert!(privacy.contains("id=\"pt-justina\""));
+    assert!(privacy.contains("Anthropic"));
     assert!(privacy.contains("Justa Plus"));
     assert!(privacy.contains("mailto:aacnsilva@hotmail.com"));
     assert!(privacy.contains("class=\"wordmark\""));
