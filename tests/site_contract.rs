@@ -446,13 +446,13 @@ fn assert_justa_fair_split_landing(root: &Path) {
         "landing should be the Fair-split page"
     );
     assert!(landing.contains("Download on the"));
-    // The app is live, so only the block of features from later releases may say "Coming soon",
-    // once, on its heading. It names no tier or price.
-    assert!(landing.contains("id=\"coming\""));
-    assert!(landing.contains("Coming in a future release"));
-    assert_eq!(landing.matches("Coming soon").count(), 1);
-    assert!(landing.contains(r#"<span class="soon"><span class="en">Coming soon</span>"#));
-    assert!(!landing.contains("Justa Max"));
+    // Everything on the page is in the App Store version. Nothing is announced ahead.
+    assert!(landing.contains("id=\"released\""));
+    assert!(!landing.contains("Coming soon"));
+    assert!(landing.contains("Justina"));
+    assert!(landing.contains("id=\"max\""));
+    assert!(landing.contains(r#"<div class="amount">€5,99<small>"#));
+    assert!(landing.contains("€49,99 a year"));
     // Euros are the base price. The App Store converts them per country.
     assert!(landing.contains(r#"<div class="amount">€9,99<small>"#));
     assert!(landing.contains(r#"<div class="amount">€2,99<small>"#));
@@ -522,7 +522,10 @@ fn assert_justa_fair_split_landing(root: &Path) {
     assert!(landing.contains("id=\"calc-square\""));
     // Privacy says where everything goes, including what does leave the iPhone.
     assert!(landing.contains("id=\"privacy\""));
-    assert!(landing.contains("Data Not Collected"));
+    // Justina sends questions to a service, so neither claim is true any more.
+    assert!(!landing.contains("Data Not Collected"));
+    assert!(!landing.contains("no server"));
+    assert!(landing.contains("Questions to Justina"));
     assert!(landing.contains("Where everything goes"));
     assert!(landing.contains("Anyone who can open that folder can read the book"));
     // Plans say exactly where free stops.
@@ -539,7 +542,7 @@ fn assert_justa_fair_split_landing(root: &Path) {
     assert!(landing.contains("sem o aperto"));
     assert!(landing.contains("Contas partilhadas"));
     assert!(landing.contains("Descarregar na"));
-    assert_eq!(landing.matches("Em breve").count(), 1);
+    assert!(!landing.contains("Em breve"));
     assert!(landing.contains("pasta do cofre da Justa Plus"));
     assert!(landing.contains("política de privacidade"));
     assert!(landing.contains("Começar a partilhar"));
@@ -655,7 +658,7 @@ expected = {
     "name": "Justa",
     "operatingSystem": "iOS",
     "applicationCategory": "FinanceApplication",
-    "description": "Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no server, no analytics.",
+    "description": "Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no ads, no analytics, and your book stays on your iPhone.",
     "url": "https://aacnsilva.com/justa/",
     "installUrl": "https://apps.apple.com/app/id6813808595",
     "sameAs": "https://apps.apple.com/app/id6813808595",

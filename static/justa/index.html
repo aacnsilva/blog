@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Justa — Shared bills, split fairly</title>
-  <meta name="description" content="Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no server, no analytics." />
+  <meta name="description" content="Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no ads, no analytics, and your book stays on your iPhone." />
   <meta name="theme-color" content="#F4F7FC" />
   <meta property="og:title" content="Justa — Shared bills, split fairly" />
   <meta property="og:description" content="Household money, without the dread. Private by design." />
@@ -26,7 +26,7 @@
       "name": "Justa",
       "operatingSystem": "iOS",
       "applicationCategory": "FinanceApplication",
-      "description": "Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no server, no analytics.",
+      "description": "Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no ads, no analytics, and your book stays on your iPhone.",
       "url": "https://aacnsilva.com/justa/",
       "installUrl": "https://apps.apple.com/app/id6813808595",
       "sameAs": "https://apps.apple.com/app/id6813808595",
@@ -105,7 +105,7 @@
        always as big as the longer one and switching language moves nothing on the page.
        Every .en/.pt pair needs a grid parent: .t for blocks, .ti for inline pieces. */
     .t { display: grid; }
-    .ti, .soon, .pill, .ribbon-tag, .ask-go, .amount small { display: inline-grid; }
+    .ti, .pill, .ribbon-tag, .ask-go, .amount small { display: inline-grid; }
     .en, .pt { grid-area: 1 / 1; min-width: 0; transition: opacity 0.25s ease, visibility 0s; }
     [data-lang="en"] .pt, [data-lang="pt"] .en { visibility: hidden; opacity: 0; transition: opacity 0.25s ease, visibility 0s 0.25s; }
 
@@ -223,9 +223,6 @@
     .coming-head { margin: 4rem 0 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.1rem; }
     .coming-head h3 { font-size: 2.1rem; line-height: 1.1; }
     .coming-head p { flex-basis: 100%; margin: 0; color: var(--soft); font-size: 1rem; }
-    .soon { font-size: 0.8rem; font-weight: 600; padding: 0.3rem 0.7rem; border-radius: 10px; color: #9A4200; background: color-mix(in srgb, var(--sienna) 12%, transparent); white-space: nowrap; }
-    .feature.later { background: none; border: 1.5px dashed rgba(16, 27, 51, 0.28); }
-    .feature.later .badge { background: var(--surface); color: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
 
     /* Privacy band */
     .privacy { background: var(--text); color: #fff; padding: 6rem 0; margin: 1.5rem 0; }
@@ -252,7 +249,7 @@
     .leaves { --dot: #F5BA55; --dot-text: #F8CD85; }
 
     /* Plans */
-    .prices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+    .prices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
     .price { background: var(--surface); border: 1px solid var(--line); border-radius: 28px; padding: 2rem 1.75rem; position: relative; min-width: 0; }
     .price.plus { border-color: var(--cobalt); box-shadow: 0 0 0 1px var(--cobalt) inset; }
     .price.pro { border-color: var(--moss); box-shadow: 0 0 0 1px var(--moss) inset; }
@@ -432,7 +429,7 @@
         </div>
         <ul class="trust">
           <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="ti"><span class="en">No account</span><span class="pt" lang="pt-PT">Sem conta</span></span></li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="ti"><span class="en">No server</span><span class="pt" lang="pt-PT">Sem servidor</span></span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="ti"><span class="en">Your book stays on your iPhone</span><span class="pt" lang="pt-PT">O livro fica no seu iPhone</span></span></li>
           <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="ti"><span class="en">No ads or analytics</span><span class="pt" lang="pt-PT">Sem anúncios nem análises</span></span></li>
         </ul>
       </div>
@@ -575,42 +572,47 @@
       </div>
       <p class="also t"><span class="en">Also in the free book: search that ignores accents, several households, and a switch to hide amounts when someone is looking over your shoulder.</span><span class="pt" lang="pt-PT">Também no livro grátis: pesquisa que ignora acentos, várias casas, e um botão para esconder valores quando alguém espreita por cima do ombro.</span></p>
 
-      <div id="coming">
+      <div id="released">
         <div class="coming-head">
-          <h3 class="t"><span class="en">Coming in a future release</span><span class="pt" lang="pt-PT">A chegar numa próxima versão</span></h3>
-          <span class="soon"><span class="en">Coming soon</span><span class="pt" lang="pt-PT">Em breve</span></span>
-          <p class="t"><span class="en">These arrive as updates to the same app. New Pro features join the same subscription.</span><span class="pt" lang="pt-PT">Chegam como atualizações da mesma app. As novidades Pro entram na mesma subscrição.</span></p>
+          <h3 class="t"><span class="en">More that Justa takes off your hands</span><span class="pt" lang="pt-PT">Mais trabalho que a Justa lhe tira</span></h3>
+          <p class="t"><span class="en">All in the app today. The label on each says what is free.</span><span class="pt" lang="pt-PT">Já está tudo na app. A etiqueta de cada uma diz o que é grátis.</span></p>
         </div>
         <div class="cards features">
-          <article class="card feature later">
+          <article class="card feature">
             <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-card"/></svg></span>
             <h4 class="t"><span class="en">Pay with Apple Pay, confirm with a swipe</span><span class="pt" lang="pt-PT">Pague com Apple Pay, confirme com um gesto</span></h4>
             <p class="t"><span class="en">A Shortcuts automation queues each Apple Pay payment, even while the iPhone is locked. Swipe right to keep it, left to ignore it.</span><span class="pt" lang="pt-PT">Uma automatização da app Atalhos põe em fila cada pagamento com Apple Pay, mesmo com o iPhone bloqueado. Deslize para a direita para ficar, para a esquerda para ignorar.</span></p>
+            <div class="card-foot"><span class="tag"><span class="t"><span class="en">30 a month free · no limit with Pro</span><span class="pt" lang="pt-PT">30 por mês grátis · sem limite com o Pro</span></span></span></div>
           </article>
-          <article class="card feature later">
+          <article class="card feature">
             <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-list"/></svg></span>
             <h4 class="t"><span class="en">Find what you forgot to log</span><span class="pt" lang="pt-PT">Encontre o que ficou por registar</span></h4>
             <p class="t"><span class="en">Open your bank’s CSV export and Justa shows only the payments missing from the book. No bank login, no bank link.</span><span class="pt" lang="pt-PT">Abra o ficheiro CSV exportado do banco e a Justa mostra só os pagamentos que faltam no livro. Sem dados de acesso ao banco, sem ligação ao banco.</span></p>
+            <div class="card-foot"><span class="tag"><span class="t"><span class="en">One check a month free · no limit with Pro</span><span class="pt" lang="pt-PT">Uma conferência por mês grátis · sem limite com o Pro</span></span></span></div>
           </article>
-          <article class="card feature later">
+          <article class="card feature">
             <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-fork"/></svg></span>
             <h4 class="t"><span class="en">Try the big change first</span><span class="pt" lang="pt-PT">Experimente primeiro a grande mudança</span></h4>
             <p class="t"><span class="en">Parental leave, part-time, a mortgage, a car. See who covers the plan before anything changes in the book.</span><span class="pt" lang="pt-PT">Licença parental, tempo parcial, um crédito à habitação, um carro. Veja quem cobre o plano antes de mudar alguma coisa no livro.</span></p>
+            <div class="card-foot"><span class="tag"><span class="t"><span class="en">Try it free · save it with Pro</span><span class="pt" lang="pt-PT">Experimente grátis · guarde com o Pro</span></span></span></div>
           </article>
-          <article class="card feature later">
+          <article class="card feature">
             <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-bell"/></svg></span>
             <h4 class="t"><span class="en">Know before the price jumps</span><span class="pt" lang="pt-PT">Saiba antes de o preço subir</span></h4>
             <p class="t"><span class="en">Keep each bill’s contract dates with it. Get a reminder before a minimum term ends or a promo price runs out.</span><span class="pt" lang="pt-PT">Guarde as datas do contrato junto de cada conta. Receba um lembrete antes de a fidelização acabar ou de o preço promocional terminar.</span></p>
+            <div class="card-foot"><span class="tag"><span class="t"><span class="en">Contract dates free · reminders with Pro</span><span class="pt" lang="pt-PT">Datas do contrato grátis · lembretes com o Pro</span></span></span></div>
           </article>
-          <article class="card feature later">
+          <article class="card feature">
             <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-calendar"/></svg></span>
             <h4 class="t"><span class="en">Your year, as a story</span><span class="pt" lang="pt-PT">O seu ano, contado</span></h4>
             <p class="t"><span class="en">Each December, a swipeable look back at the household’s year, with cards you can share that show percentages, not amounts.</span><span class="pt" lang="pt-PT">Em cada dezembro, um olhar para trás sobre o ano da casa, com cartões para partilhar que mostram percentagens, não valores.</span></p>
+            <div class="card-foot"><span class="tag"><span class="t"><span class="en">Summary card free · full story with Pro</span><span class="pt" lang="pt-PT">Cartão-resumo grátis · história completa com o Pro</span></span></span></div>
           </article>
-          <article class="card feature later">
+          <article class="card feature">
             <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-chat"/></svg></span>
             <h4 class="t"><span class="en">Ask the book, it answers back</span><span class="pt" lang="pt-PT">Pergunte ao livro, ele responde</span></h4>
-            <p class="t"><span class="en">Her name is Justina. Justa’s companion reads the household open on your iPhone and answers in plain words and charts.</span><span class="pt" lang="pt-PT">Chama-se Justina. A companheira da Justa lê a casa aberta no iPhone e responde em palavras simples e gráficos.</span></p>
+            <p class="t"><span class="en">Her name is Justina. She answers questions about the household open on your iPhone, in plain words and charts, and prepares changes you save with a tap. She asks before anything is sent.</span><span class="pt" lang="pt-PT">Chama-se Justina. Responde a perguntas sobre a casa aberta no iPhone, em palavras simples e gráficos, e prepara alterações que grava com um toque. Pergunta antes de enviar seja o que for.</span></p>
+            <div class="card-foot"><span class="tag">Justa Max</span></div>
           </article>
         </div>
       </div>
@@ -621,7 +623,7 @@
         <div class="section-head">
           <span class="eyebrow ti"><span class="en">Private by design</span><span class="pt" lang="pt-PT">Privada de raiz</span></span>
           <h2 id="privacy-title" class="t"><span class="en">Your money talk <em>stays at home.</em></span><span class="pt" lang="pt-PT">A conversa do dinheiro <em>fica em casa.</em></span></h2>
-          <p class="t"><span class="en">Incomes, rent, who paid for what: it’s nobody’s business but yours. Justa has no account and no server, so there is nothing to sign up for and nothing for us to see.</span><span class="pt" lang="pt-PT">Rendimentos, renda, quem pagou o quê: não é da conta de mais ninguém. A Justa não tem conta nem servidor, por isso não há nada para criar e nada para vermos.</span></p>
+          <p class="t"><span class="en">Incomes, rent, who paid for what: it’s nobody’s business but yours. Justa has no account, and your book is not kept on a server of ours. The one feature that sends anything to us is Justina, the optional chat, and she asks first.</span><span class="pt" lang="pt-PT">Rendimentos, renda, quem pagou o quê: não é da conta de mais ninguém. A Justa não tem conta, e o livro não fica guardado num servidor nosso. A única função que nos envia alguma coisa é a Justina, a conversa opcional, e pergunta primeiro.</span></p>
         </div>
 
         <div class="zeros">
@@ -641,9 +643,9 @@
             <p class="t"><span class="en">No crash reporting either.</span><span class="pt" lang="pt-PT">Nem relatórios de falhas.</span></p>
           </div>
           <div class="zero">
-            <div class="n words"><span class="en">Data Not Collected</span><span class="pt" lang="pt-PT">Dados não recolhidos</span></div>
-            <b class="t"><span class="en">on the App Store privacy label</span><span class="pt" lang="pt-PT">na etiqueta de privacidade da App Store</span></b>
-            <p class="t"><span class="en">Apple’s wording, not ours.</span><span class="pt" lang="pt-PT">Palavras da Apple, não nossas.</span></p>
+            <div class="n words"><span class="en">Only if you ask</span><span class="pt" lang="pt-PT">Só se perguntar</span></div>
+            <b class="t"><span class="en">does anything reach our service</span><span class="pt" lang="pt-PT">é que algo chega ao nosso serviço</span></b>
+            <p class="t"><span class="en">The App Store privacy label lists what Justina uses. None of it is for tracking.</span><span class="pt" lang="pt-PT">A etiqueta de privacidade da App Store indica o que a Justina usa. Nada serve para o seguir.</span></p>
           </div>
         </div>
 
@@ -656,11 +658,11 @@
           <dl>
             <div class="ledger-row stays">
               <dt class="t"><span class="en">Your household book</span><span class="pt" lang="pt-PT">O livro da casa</span></dt>
-              <dd><span class="t"><span class="en"><span><b>Stays on your iPhone.</b> Bills, incomes, names and who paid what. We never receive any of it.</span></span><span class="pt" lang="pt-PT"><span><b>Fica no seu iPhone.</b> Contas, rendimentos, nomes e quem pagou o quê. Nunca recebemos nada disso.</span></span></span></dd>
+              <dd><span class="t"><span class="en"><span><b>Stays on your iPhone.</b> Bills, incomes, names and who paid what. We receive none of it unless you ask Justina.</span></span><span class="pt" lang="pt-PT"><span><b>Fica no seu iPhone.</b> Contas, rendimentos, nomes e quem pagou o quê. Não recebemos nada disso, a não ser que pergunte à Justina.</span></span></span></dd>
             </div>
             <div class="ledger-row stays">
               <dt class="t"><span class="en">Receipt photos and PDFs</span><span class="pt" lang="pt-PT">Fotografias e PDFs de faturas</span></dt>
-              <dd><span class="t"><span class="en"><span><b>Read on your iPhone.</b> Never uploaded, never kept. Only the fields you keep go into the book.</span></span><span class="pt" lang="pt-PT"><span><b>Lidos no seu iPhone.</b> Nunca enviados, nunca guardados. Só os campos que ficar entram no livro.</span></span></span></dd>
+              <dd><span class="t"><span class="en"><span><b>Read on your iPhone.</b> Scanning uploads nothing and keeps no file. A photo leaves only if you attach it to a question for Justina.</span></span><span class="pt" lang="pt-PT"><span><b>Lidos no seu iPhone.</b> A leitura não envia nada nem guarda o ficheiro. Uma foto só sai se a anexar a uma pergunta à Justina.</span></span></span></dd>
             </div>
             <div class="ledger-row stays">
               <dt>Face ID</dt>
@@ -671,12 +673,16 @@
               <dd><span class="t"><span class="en"><span><b>Goes to a folder you choose.</b> iCloud Drive, Dropbox, Google Drive, or On My iPhone. Anyone who can open that folder can read the book, so share it only with your household.</span></span><span class="pt" lang="pt-PT"><span><b>Vai para uma pasta que escolher.</b> iCloud Drive, Dropbox, Google Drive ou Neste iPhone. Quem conseguir abrir essa pasta consegue ler o livro, por isso partilhe-a só com a sua casa.</span></span></span></dd>
             </div>
             <div class="ledger-row leaves">
+              <dt class="t"><span class="en">Questions to Justina</span><span class="pt" lang="pt-PT">Perguntas à Justina</span></dt>
+              <dd><span class="t"><span class="en"><span><b>Go to our answer service, then to Anthropic.</b> Your question, and the names and figures needed to answer it. We don’t store them. Anthropic normally deletes them within 30 days. Only with Justa Max, and only after you agree.</span></span><span class="pt" lang="pt-PT"><span><b>Vão para o nosso serviço de respostas e depois para a Anthropic.</b> A pergunta, e os nomes e valores necessários para responder. Não os guardamos. A Anthropic normalmente apaga-os no prazo de 30 dias. Só com o Justa Max, e só depois de aceitar.</span></span></span></dd>
+            </div>
+            <div class="ledger-row leaves">
               <dt class="t"><span class="en">Purchases</span><span class="pt" lang="pt-PT">Compras</span></dt>
-              <dd><span class="t"><span class="en"><span><b>Handled by Apple.</b> Justa Plus and Justa Pro go through the App Store. We never see your card.</span></span><span class="pt" lang="pt-PT"><span><b>Tratadas pela Apple.</b> A Justa Plus e o Justa Pro passam pela App Store. Nunca vemos o seu cartão.</span></span></span></dd>
+              <dd><span class="t"><span class="en"><span><b>Handled by Apple.</b> Every purchase goes through the App Store. We never see your card. With Justa Max, our service gets Apple’s proof of the subscription, to count your messages.</span></span><span class="pt" lang="pt-PT"><span><b>Tratadas pela Apple.</b> Todas as compras passam pela App Store. Nunca vemos o seu cartão. Com o Justa Max, o nosso serviço recebe a prova da subscrição dada pela Apple, para contar as mensagens.</span></span></span></dd>
             </div>
             <div class="ledger-row leaves">
               <dt class="t"><span class="en">Questions you ask on this page</span><span class="pt" lang="pt-PT">Perguntas feitas nesta página</span></dt>
-              <dd><span class="t"><span class="en"><span><b>Go to our answer service.</b> Only the question you type is sent. Nothing from the app ever is.</span></span><span class="pt" lang="pt-PT"><span><b>Vão para o nosso serviço de respostas.</b> Só é enviada a pergunta que escrever. Da app nunca sai nada.</span></span></span></dd>
+              <dd><span class="t"><span class="en"><span><b>Go to our answer service.</b> Only the question you type on this page is sent. It cannot see your household.</span></span><span class="pt" lang="pt-PT"><span><b>Vão para o nosso serviço de respostas.</b> Só é enviada a pergunta que escrever nesta página. Não vê a sua casa.</span></span></span></dd>
             </div>
           </dl>
         </div>
@@ -728,8 +734,21 @@
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">A chapter for every month: how it went, and what to put aside in each account</span><span class="pt" lang="pt-PT">Um capítulo para cada mês: como correu e quanto pôr de lado em cada conta</span></span></li>
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Savings goals with a monthly plan and who put in what</span><span class="pt" lang="pt-PT">Objetivos de poupança com plano mensal e quem pôs o quê</span></span></li>
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Start sharing and Join, while the subscription lasts</span><span class="pt" lang="pt-PT">Começar a partilhar e Entrar, enquanto a subscrição durar</span></span></li>
-            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Each new Pro feature, as it lands</span><span class="pt" lang="pt-PT">Cada novidade Pro, assim que chega</span></span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">To confirm, statement checks, contract reminders, What if, and Year in Justa, without the limits</span><span class="pt" lang="pt-PT">Por confirmar, conferir o extrato, lembretes de contratos, E se? e O ano na Justa, sem limites</span></span></li>
             <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Family Sharing included. Renews until you cancel.</span><span class="pt" lang="pt-PT">Partilha em família incluída. Renova-se até cancelar.</span></span></li>
+          </ul>
+        </article>
+        <article class="price max" id="max">
+          <div class="for-who t"><span class="en">A book you can talk to</span><span class="pt" lang="pt-PT">Um livro com quem conversar</span></div>
+          <h3>Justa Max</h3>
+          <div class="amount">€5,99<small><span class="en">a month</span><span class="pt" lang="pt-PT">por mês</span></small></div>
+          <p class="pitch t"><span class="en">or €49,99 a year, about €4,17 a month. Everything in Pro, plus Justina.</span><span class="pt" lang="pt-PT">ou €49,99 por ano, cerca de €4,17 por mês. Tudo o que está no Pro, mais a Justina.</span></p>
+          <ul>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Everything in Justa Pro</span><span class="pt" lang="pt-PT">Tudo o que está no Justa Pro</span></span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Justina, up to 300 messages a month</span><span class="pt" lang="pt-PT">A Justina, até 300 mensagens por mês</span></span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Attach a photo or a PDF of a bill to a question</span><span class="pt" lang="pt-PT">Anexe a uma pergunta a foto ou o PDF de uma fatura</span></span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Changes on a card. Nothing is saved until you tap.</span><span class="pt" lang="pt-PT">Alterações num cartão. Nada é gravado sem o seu toque.</span></span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="en">Family Sharing not included. Renews until you cancel.</span><span class="pt" lang="pt-PT">Partilha em família não incluída. Renova-se até cancelar.</span></span></li>
           </ul>
         </article>
       </div>
@@ -744,11 +763,13 @@
               <th scope="col">Justa</th>
               <th scope="col">Plus</th>
               <th scope="col">Pro</th>
+              <th scope="col">Max</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <th scope="row"><span class="t"><span class="en">Plan, extras, settle up, insights, accounts</span><span class="pt" lang="pt-PT">Plano, extras, ajuste, resumo, contas</span></span></th>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
@@ -758,11 +779,13 @@
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
             </tr>
             <tr>
               <th scope="row"><span class="t"><span class="en">Sharing across two iPhones</span><span class="pt" lang="pt-PT">Partilha entre dois iPhones</span></span></th>
               <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+              <td><span class="t"><span class="en">While subscribed</span><span class="pt" lang="pt-PT">Enquanto durar</span></span></td>
               <td><span class="t"><span class="en">While subscribed</span><span class="pt" lang="pt-PT">Enquanto durar</span></span></td>
             </tr>
             <tr>
@@ -770,11 +793,13 @@
               <td><span class="t"><span class="en">5 a month</span><span class="pt" lang="pt-PT">5 por mês</span></span></td>
               <td><span class="t"><span class="en">5 a month</span><span class="pt" lang="pt-PT">5 por mês</span></span></td>
               <td><span class="t"><span class="en">Unlimited</span><span class="pt" lang="pt-PT">Sem limite</span></span></td>
+              <td><span class="t"><span class="en">Unlimited</span><span class="pt" lang="pt-PT">Sem limite</span></span></td>
             </tr>
             <tr>
               <th scope="row"><span class="t"><span class="en">Month chapters</span><span class="pt" lang="pt-PT">Capítulos do mês</span></span></th>
               <td><span class="t"><span class="en">1 for the household</span><span class="pt" lang="pt-PT">1 para a casa</span></span></td>
               <td><span class="t"><span class="en">1 for the household</span><span class="pt" lang="pt-PT">1 para a casa</span></span></td>
+              <td><span class="t"><span class="en">Every month</span><span class="pt" lang="pt-PT">Todos os meses</span></span></td>
               <td><span class="t"><span class="en">Every month</span><span class="pt" lang="pt-PT">Todos os meses</span></span></td>
             </tr>
             <tr>
@@ -782,6 +807,42 @@
               <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
               <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
               <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="t"><span class="en">Apple Pay payments to confirm</span><span class="pt" lang="pt-PT">Pagamentos Apple Pay por confirmar</span></span></th>
+              <td><span class="t"><span class="en">30 a month</span><span class="pt" lang="pt-PT">30 por mês</span></span></td>
+              <td><span class="t"><span class="en">30 a month</span><span class="pt" lang="pt-PT">30 por mês</span></span></td>
+              <td><span class="t"><span class="en">No limit</span><span class="pt" lang="pt-PT">Sem limite</span></span></td>
+              <td><span class="t"><span class="en">No limit</span><span class="pt" lang="pt-PT">Sem limite</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="t"><span class="en">Bank statement checks</span><span class="pt" lang="pt-PT">Conferências do extrato</span></span></th>
+              <td><span class="t"><span class="en">1 a month, 3 results</span><span class="pt" lang="pt-PT">1 por mês, 3 resultados</span></span></td>
+              <td><span class="t"><span class="en">1 a month, 3 results</span><span class="pt" lang="pt-PT">1 por mês, 3 resultados</span></span></td>
+              <td><span class="t"><span class="en">No limit</span><span class="pt" lang="pt-PT">Sem limite</span></span></td>
+              <td><span class="t"><span class="en">No limit</span><span class="pt" lang="pt-PT">Sem limite</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="t"><span class="en">Contract reminders</span><span class="pt" lang="pt-PT">Lembretes de contratos</span></span></th>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="t"><span class="en">Saved What if scenarios</span><span class="pt" lang="pt-PT">Cenários E se? guardados</span></span></th>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+              <td><span class="t"><span class="en">Included</span><span class="pt" lang="pt-PT">Incluído</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="t"><span class="en">Justina</span><span class="pt" lang="pt-PT">Justina</span></span></th>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td class="no"><span class="t"><span class="en">Not included</span><span class="pt" lang="pt-PT">Não incluído</span></span></td>
+              <td><span class="t"><span class="en">300 messages a month</span><span class="pt" lang="pt-PT">300 mensagens por mês</span></span></td>
             </tr>
           </tbody>
         </table>
@@ -794,11 +855,11 @@
         </div>
         <div class="note">
           <b class="t"><span class="en">Both iPhones need an unlock</span><span class="pt" lang="pt-PT">Os dois iPhones precisam de desbloqueio</span></b>
-          <p class="t"><span class="en">Starting and joining a shared household each need Plus or Pro. Both include Family Sharing, so one purchase can cover your family group.</span><span class="pt" lang="pt-PT">Começar a partilhar e entrar numa casa partilhada precisam, cada um, da Plus ou do Pro. Ambos incluem Partilha em família, por isso uma compra pode servir o seu grupo familiar.</span></p>
+          <p class="t"><span class="en">Starting and joining a shared household each need Plus or Pro. Plus and Pro include Family Sharing, so one purchase can cover your family group.</span><span class="pt" lang="pt-PT">Começar a partilhar e entrar numa casa partilhada precisam, cada um, da Plus ou do Pro. A Plus e o Pro incluem Partilha em família, por isso uma compra pode servir o seu grupo familiar.</span></p>
         </div>
       </div>
 
-      <p class="price-note t"><span class="en"><span>Prices are in euros. The App Store shows the price for your country. Justa Pro renews unless you cancel at least 24 hours before the period ends. Manage or cancel it in Settings › Apple Account › Subscriptions. If Plus or Pro ends, new changes stay on that iPhone until one of them is unlocked again. Apple processes the payment. <span class="price-links"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> · <a href="./privacy/">Privacy Policy</a></span></span></span><span class="pt" lang="pt-PT"><span>Os preços estão em euros. A App Store mostra o preço do seu país. O Justa Pro renova-se, a menos que cancele pelo menos 24 horas antes do fim do período. Gira ou cancele em Definições › Conta Apple › Subscrições. Se a Plus ou a Pro acabar, as alterações novas ficam nesse iPhone até uma delas voltar a ser desbloqueada. A Apple processa o pagamento. <span class="price-links"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de utilização</a> · <a href="./privacy/">Política de privacidade</a></span></span></span></p>
+      <p class="price-note t"><span class="en"><span>Prices are in euros. The App Store shows the price for your country. Justa Pro and Justa Max renew unless you cancel at least 24 hours before the period ends. Manage or cancel them in Settings › Apple Account › Subscriptions. If Plus or Pro ends, new changes stay on that iPhone until one of them is unlocked again. Apple processes the payment. <span class="price-links"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> · <a href="./privacy/">Privacy Policy</a></span></span></span><span class="pt" lang="pt-PT"><span>Os preços estão em euros. A App Store mostra o preço do seu país. O Justa Pro e o Justa Max renovam-se, a menos que cancele pelo menos 24 horas antes do fim do período. Gira ou cancele em Definições › Conta Apple › Subscrições. Se a Plus ou a Pro acabar, as alterações novas ficam nesse iPhone até uma delas voltar a ser desbloqueada. A Apple processa o pagamento. <span class="price-links"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de utilização</a> · <a href="./privacy/">Política de privacidade</a></span></span></span></p>
     </section>
 
     <section class="wrap" id="themes" aria-labelledby="themes-title">
@@ -849,7 +910,7 @@
         </details>
         <details>
           <summary><span class="t"><span class="en">Does a receipt photo leave my iPhone?</span><span class="pt" lang="pt-PT">Uma fotografia de fatura sai do meu iPhone?</span></span></summary>
-          <p class="t"><span class="en">No. Justa reads the text on this iPhone with Apple Vision, or straight from a PDF’s text layer. The file is never uploaded or saved. Only the fields you keep — title, amount, date, category, note — go into the household book. Five scans a month are free on each iPhone, and they come back on the 1st. Justa Pro scans without a limit.</span><span class="pt" lang="pt-PT">Não. A Justa lê o texto neste iPhone com o Vision da Apple, ou directamente da camada de texto de um PDF. O ficheiro nunca é enviado nem guardado. Só os campos que ficar — título, valor, data, categoria, nota — entram no livro da casa. Cinco leituras por mês são grátis em cada iPhone, e voltam no dia 1. O Justa Pro lê sem limite.</span></p>
+          <p class="t"><span class="en">Not when you scan it. Justa reads the text on this iPhone with Apple Vision, or straight from a PDF’s text layer, and the file is not uploaded or saved. A photo leaves the iPhone only if you attach it to a question for Justina, and Justa asks before the first one. Only the fields you keep — title, amount, date, category, note — go into the household book. Five scans a month are free on each iPhone, and they come back on the 1st. Justa Pro scans without a limit.</span><span class="pt" lang="pt-PT">Não, quando a lê com a app. A Justa lê o texto neste iPhone com o Vision da Apple, ou diretamente da camada de texto de um PDF, e o ficheiro não é enviado nem guardado. Uma foto só sai do iPhone se a anexar a uma pergunta à Justina, e a Justa pergunta antes da primeira. Só os campos que ficar — título, valor, data, categoria, nota — entram no livro da casa. Cinco leituras por mês são grátis em cada iPhone, e voltam no dia 1. O Justa Pro lê sem limite.</span></p>
         </details>
         <details>
           <summary><span class="t"><span class="en">Do you connect to my bank?</span><span class="pt" lang="pt-PT">Ligam-se ao meu banco?</span></span></summary>
@@ -857,7 +918,7 @@
         </details>
         <details>
           <summary><span class="t"><span class="en">What does Justa Pro add?</span><span class="pt" lang="pt-PT">O que acrescenta o Justa Pro?</span></span></summary>
-          <p class="t"><span class="en">Unlimited receipt scans, a chapter for every month that has closed, and savings goals. It also unlocks sharing while the subscription lasts. Without it, each iPhone gets five scans a month, every month still shows its result, and the household gets one full chapter, the same month on every iPhone. Pro follows your Apple ID and is never written into the shared folder. If it ends, your goals and chapter choices stay in the household book and come back with Pro.</span><span class="pt" lang="pt-PT">Leituras de faturas sem limite, um capítulo para cada mês que já fechou e objetivos de poupança. Também desbloqueia a partilha enquanto a subscrição durar. Sem ele, cada iPhone tem cinco leituras por mês, cada mês continua a mostrar o seu resultado, e a casa tem um capítulo completo, o mesmo mês em todos os iPhones. O Pro segue o seu Apple ID e nunca é escrito na pasta partilhada. Se acabar, os objetivos e as escolhas dos capítulos ficam no livro da casa e voltam com o Pro.</span></p>
+          <p class="t"><span class="en">Unlimited receipt scans, a chapter for every month that has closed, savings goals, contract reminders, saved What if scenarios, the full Year in Justa, and no limit on Apple Pay payments or statement checks. It also unlocks sharing while the subscription lasts. Without it, each iPhone gets five scans a month, every month still shows its result, and the household gets one full chapter, the same month on every iPhone. Pro follows your Apple ID and is never written into the shared folder. If it ends, your goals and chapter choices stay in the household book and come back with Pro.</span><span class="pt" lang="pt-PT">Leituras de faturas sem limite, um capítulo para cada mês que já fechou, objetivos de poupança, lembretes de contratos, cenários E se? guardados, O ano na Justa completo, e pagamentos Apple Pay e conferências do extrato sem limite. Também desbloqueia a partilha enquanto a subscrição durar. Sem ele, cada iPhone tem cinco leituras por mês, cada mês continua a mostrar o seu resultado, e a casa tem um capítulo completo, o mesmo mês em todos os iPhones. O Pro segue o seu Apple ID e nunca é escrito na pasta partilhada. Se acabar, os objetivos e as escolhas dos capítulos ficam no livro da casa e voltam com o Pro.</span></p>
         </details>
         <details>
           <summary><span class="t"><span class="en">Can we each have our own theme?</span><span class="pt" lang="pt-PT">Podemos ter cada um o seu tema?</span></span></summary>
@@ -869,7 +930,7 @@
         </details>
         <details>
           <summary><span class="t"><span class="en">What do you collect?</span><span class="pt" lang="pt-PT">O que recolhem?</span></span></summary>
-          <p class="t"><span class="en"><span>Nothing. See the <a href="./privacy/">privacy policy</a>.</span></span><span class="pt" lang="pt-PT"><span>Nada. Veja a <a href="./privacy/">política de privacidade</a>.</span></span></p>
+          <p class="t"><span class="en"><span>Nothing, unless you use Justina. Then your questions, and the names and figures needed to answer them, go to our service and to Anthropic to write the answer. We don’t store them, but we keep a subscription identifier, a message count, and a security key for your iPhone. Nothing is used for tracking or ads. See the <a href="./privacy/">privacy policy</a>.</span></span><span class="pt" lang="pt-PT"><span>Nada, a não ser que use a Justina. Nesse caso, as perguntas, e os nomes e valores necessários para responder, vão para o nosso serviço e para a Anthropic, que escreve a resposta. Não os guardamos, mas guardamos um identificador da subscrição, a contagem de mensagens e uma chave de segurança do seu iPhone. Nada serve para o seguir nem para anúncios. Veja a <a href="./privacy/">política de privacidade</a>.</span></span></p>
         </details>
       </div>
     </section>
@@ -926,8 +987,8 @@
       pt: "Justa — Contas partilhadas, divididas com justiça"
     };
     const descriptions = {
-      en: "Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no server, no analytics.",
-      pt: "Contas partilhadas, divididas com justiça. A Justa planeia o mês, divide-o pelo rendimento, regista as extras e diz quem paga a quem. Privada de raiz: sem conta, sem servidor, sem análises."
+      en: "Shared bills, split fairly. Justa plans the month, splits it by income, logs the extras, and tells you who pays whom. Private by design: no account, no ads, no analytics, and your book stays on your iPhone.",
+      pt: "Contas partilhadas, divididas com justiça. A Justa planeia o mês, divide-o pelo rendimento, regista as extras e diz quem paga a quem. Privada de raiz: sem conta, sem anúncios, sem análises, e o livro fica no seu iPhone."
     };
     const storeLabels = { en: "Download on the App Store", pt: "Descarregar na App Store" };
 
